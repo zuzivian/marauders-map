@@ -18,6 +18,27 @@ const verdict = (j: W.Job) => {
 const job = (over: Partial<W.Job>): W.Job => ({ key: "1", title: "", url: "https://example.com/1", posted: null, closes: null, countries: ["US"], location: "", ...over });
 const byTitle = (jobs: W.Job[], re: RegExp) => jobs.find((j) => re.test(j.title))!;
 
+// These are pinned to the recorded responses above, not to the live hiring.json.
+// The watcher must be able to add or retire postings without invalidating parser/diff fixtures.
+const salesforcePostings: Posting[] = [
+  { title: "Summer 2027 Intern - MBA Business Value & Strategic Selling Consultant", url: "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---MBA-Business-Value---Strategic-Selling-Consultant_JR362509-1", posted: "2026-10-01", closes: "2026-10-20", sources: [] },
+  { title: "Summer 2027 Intern - MBA Business Value & Strategic Selling Consultant (Financial Services)", url: "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---MBA-Business-Value---Strategic-Selling-Consultant--Financial-Services-_JR362508-1", posted: "2026-10-01", closes: "2026-10-20", sources: [] },
+  { title: "Summer 2027 Intern - MBA Business Value & Strategic Selling Consultant (Healthcare & Life Sciences)", url: "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---MBA-Business-Value---Strategic-Selling-Consultant--Healthcare---Life-Sciences-_JR362499-1", posted: "2026-10-01", closes: "2026-10-20", sources: [] },
+];
+
+const waymoPostings: Posting[] = [
+  { title: "2027 Summer Intern, MBA, Operations Planning", url: "https://careers.withwaymo.com/jobs/2027-summer-intern-mba-operations-planning-san-francisco-california-united-states", posted: "2026-09-01", closes: null, sources: [] },
+  { title: "2027 Summer Intern, MBA, Strategic Finance", url: "https://careers.withwaymo.com/jobs?gh_jid=8197014", posted: "2026-09-14", closes: null, sources: [] },
+  { title: "2027 Summer Intern, MBA, Salesforce Product Owner", url: "https://careers.withwaymo.com/jobs?gh_jid=8198582", posted: "2026-09-15", closes: null, sources: [] },
+];
+
+const ibmPostings: Posting[] = [
+  { title: "2027 FLDP Summer Intern", url: "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128929", posted: "2026-08-17", closes: null, sources: [] },
+  { title: "Corporate Strategy Summer Consultant – Internship", url: "https://careers.ibm.com/en_US/careers/JobDetail/Corporate-Strategy-Summer-Consultant-Internship/130063", posted: "2026-09-09", closes: null, sources: [] },
+  { title: "Software Strategy and M&A Summer Intern", url: "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130031", posted: "2026-09-09", closes: null, sources: [] },
+  { title: "AI-First Transformation – Strategy Consultant Intern", url: "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133909", posted: "2026-09-23", closes: null, sources: [] },
+];
+
 describe("parsers on recorded responses", () => {
   it("Greenhouse (Waymo): posted date from first_published, Job Level intern flag", () => {
     const jobs = W.parseGreenhouse(fx("greenhouse-waymo.json"));
@@ -33,7 +54,7 @@ describe("parsers on recorded responses", () => {
     const list = W.parseWorkdayList(fx("workday-salesforce-interns.json"), ep);
     expect(list).toHaveLength(4);
     expect(list[0].key).toBe("JR362509");
-    expect(list[0].url).toBe(hiring.salesforce.current.postings[0].url);
+    expect(list[0].url).toBe(salesforcePostings[0].url);
     const d = W.parseWorkdayDetail(fx("workday-salesforce-detail.json"), list[0]);
     expect(d).toMatchObject({ posted: "2026-10-01", closes: "2026-10-20", countries: ["US"] });
     const de = W.parseWorkdayDetail(fx("workday-salesforce-detail-de.json"), byTitle(list, /Sales Intern \(North\)/));
@@ -50,13 +71,13 @@ describe("parsers on recorded responses", () => {
 
   it("amazon.jobs: MBA internships in, full-time MBA programs out", () => {
     const jobs = W.parseAmazon(fx("amazon.json"));
-    const known = hiring.amazon.current.postings.map((p) => W.keyFromUrl("amazon", p.url));
+    const known = ["10491075", "10491935", "10491603", "10492198", "10491574", "10493144", "10509639"];
     const matched = jobs.filter((j) => W.classify(j, CYCLE).match).map((j) => j.key);
     expect(verdict(byTitle(jobs, /MLDP\) Full-Time/))).toBe("full-time MBA role");
     expect(verdict(byTitle(jobs, /ALA\) - Product Manager Full Time/))).toBe("not an internship");
     expect(verdict(byTitle(jobs, /PMT\) Intern/))).toBe("match:requirement"); // "Currently enrolled in MBA program"
     expect(byTitle(jobs, /PMT\) Intern/).posted).toBe("2026-08-20");
-    // Every matched job is one the site already lists; the AWS HR LDP role says MBA only loosely, and is a known posting.
+    // Every matched job is among the postings known when the response was recorded.
     expect(matched.every((k) => known.includes(k))).toBe(true);
   });
 
@@ -75,7 +96,7 @@ describe("parsers on recorded responses", () => {
   it("Apple: embedded search results", () => {
     const jobs = W.parseApple(raw("apple-search.html"));
     expect(jobs[0]).toMatchObject({ key: "200676091", ref: "200676091-3810", title: "MBA Internships", posted: "2026-08-05", countries: ["US"] });
-    expect(W.keyFromUrl("apple", hiring.apple.current.postings[0].url)).toBe("200676091");
+    expect(W.keyFromUrl("apple", "https://jobs.apple.com/en-us/details/200676091-3810/mba-internships")).toBe("200676091");
     expect(verdict(byTitle(jobs, /Masters Internships/))).toBe("other degree");
     expect(() => W.parseApple("<html></html>")).toThrow(/hydration/);
   });
@@ -125,8 +146,18 @@ describe("parsers on recorded responses", () => {
     expect(verdict(byTitle(jobs, /FLDP/))).toBe("match:requirement");
     expect(verdict(byTitle(jobs, /Corporate Strategy Summer Consultant/))).toBe("match:requirement"); // "Pursuing Master of Business Administration"
     expect(verdict(byTitle(jobs, /Finance Specialist \(SAP\)/))).toBe("MBA mentioned only in passing");
-    const known = hiring.ibm.current.postings;
-    expect(known.every((p) => jobs.some((j) => W.sameJob("ibm", p, j)))).toBe(true);
+    expect(jobs.map((j) => j.key).sort()).toEqual(["128929", "130031", "130063", "130373", "133909"]);
+    for (const posting of ibmPostings) {
+      const matches = jobs.filter((j) => W.sameJob("ibm", posting, j));
+      expect(matches).toHaveLength(1);
+      expect(matches[0].title).toBe(posting.title);
+    }
+    // A stale recording must not match a new ID, even if the title is unchanged.
+    const newPosting = { ...ibmPostings[0], url: "https://careers.ibm.com/en_US/careers/JobDetail?jobId=139671" };
+    expect(jobs.some((j) => W.sameJob("ibm", newPosting, j))).toBe(false);
+    const fresh = job({ ...jobs[0], key: "139671", url: newPosting.url });
+    expect(W.diffPostings("ibm", ibmPostings, [...jobs, fresh], [fresh]).added.map((j) => j.key)).toEqual(["139671"]);
+    expect(W.diffPostings("ibm", [...ibmPostings, newPosting], [...jobs, fresh], [fresh]).added).toEqual([]);
   });
 
   it("Radancy (Intuit): list from HTML-in-JSON, then JSON-LD on the job page", () => {
@@ -245,7 +276,7 @@ describe("posting ids", () => {
 });
 
 describe("diffPostings", () => {
-  const known: Posting[] = hiring.salesforce.current.postings;
+  const known = salesforcePostings;
   const list = W.parseWorkdayList(fx("workday-salesforce-interns.json"), watch.salesforce.endpoints[0]);
   const matches = list.filter((j) => W.classify(j, CYCLE).match);
 
@@ -278,7 +309,7 @@ describe("diffPostings", () => {
 
   it("matches Waymo's slug-URL posting by title", () => {
     const jobs = W.parseGreenhouse(fx("greenhouse-waymo.json"));
-    const d = W.diffPostings("greenhouse", hiring.waymo.current.postings, jobs, jobs.filter((j) => W.classify(j, CYCLE).match));
+    const d = W.diffPostings("greenhouse", waymoPostings, jobs, jobs.filter((j) => W.classify(j, CYCLE).match));
     expect(d.added).toEqual([]);
     expect(d.present).toHaveLength(3);
   });
@@ -340,7 +371,7 @@ describe("writing helpers", () => {
 describe("renderReport", () => {
   it("lists new, gone, region-only and manual companies", () => {
     const g = W.parseGoogle(raw("google-results.html"));
-    const posting = hiring.salesforce.current.postings[0];
+    const posting = salesforcePostings[0];
     const md = W.renderReport({
       today: "2026-10-05",
       cycle: CYCLE,
