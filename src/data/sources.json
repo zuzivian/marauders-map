@@ -345,6 +345,15 @@
     "kind": "primary",
     "quote": "Role and team placement are based on business needs"
   },
+  "amazon-10630537": {
+    "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
+    "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD) (10630537)",
+    "publisher": "Amazon.jobs",
+    "published": "2026-12-16",
+    "accessed": "2026-12-28",
+    "kind": "primary",
+    "quote": null
+  },
   "amazon-10k": {
     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
     "title": "Amazon.com, Inc. Form 10-K (amzn-20251231.htm)",
@@ -2108,6 +2117,33 @@
     "kind": "primary",
     "quote": null
   },
+  "ibm-138967": {
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=138967",
+    "title": "Software and Go-To-Market Strategy Summer Intern (138967)",
+    "publisher": "IBM",
+    "published": null,
+    "accessed": "2026-12-28",
+    "kind": "primary",
+    "quote": null
+  },
+  "ibm-139671": {
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=139671",
+    "title": "2027 Intern - Corporate Development, Global M&A (139671)",
+    "publisher": "IBM",
+    "published": null,
+    "accessed": "2026-12-28",
+    "kind": "primary",
+    "quote": null
+  },
+  "ibm-145992": {
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=145992",
+    "title": "Software and Go-To-Market Strategy Summer Intern (145992)",
+    "publisher": "IBM",
+    "published": null,
+    "accessed": "2026-12-28",
+    "kind": "primary",
+    "quote": null
+  },
   "ibm-application-process": {
     "url": "https://www.ibm.com/careers/application-process",
     "title": "Application Steps & Tips | IBM Careers",
@@ -2317,7 +2353,8 @@
     "published": "2026-10-15",
     "accessed": "2026-10-18",
     "kind": "primary",
-    "quote": null
+    "quote": null,
+    "gone": "2026-12-28"
   },
   "intuit-10k": {
     "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
@@ -2410,7 +2447,8 @@
     "published": "2026-08-17",
     "accessed": "2026-10-04",
     "kind": "primary",
-    "quote": "Must be enrolled in an MBA program graduating in May/June 2028"
+    "quote": "Must be enrolled in an MBA program graduating in May/June 2028",
+    "gone": "2026-12-28"
   },
   "intuit-corpstrat-2027-pay": {
     "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-corporate-strategy-and-development-intern/27595/101313096080",
@@ -2806,6 +2844,34 @@
     "publisher": "Microsoft Careers",
     "published": "2026-11-13",
     "accessed": "2026-11-16",
+    "kind": "primary",
+    "quote": null,
+    "gone": "2026-12-28"
+  },
+  "microsoft-1970393557004807": {
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557004807",
+    "title": "Product Design: Internship Opportunities for University Students (200057343)",
+    "publisher": "Microsoft Careers",
+    "published": "2026-12-01",
+    "accessed": "2026-12-28",
+    "kind": "primary",
+    "quote": null
+  },
+  "microsoft-1970393557078227": {
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557078227",
+    "title": "UX Research: Intern Opportunities for University Students (200068431)",
+    "publisher": "Microsoft Careers",
+    "published": "2026-12-01",
+    "accessed": "2026-12-28",
+    "kind": "primary",
+    "quote": null
+  },
+  "microsoft-1970393557078228": {
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
+    "title": "UX Engineer: Intern Opportunities for University Students (200068432)",
+    "publisher": "Microsoft Careers",
+    "published": "2026-12-01",
+    "accessed": "2026-12-28",
     "kind": "primary",
     "quote": null
   },
@@ -3721,7 +3787,8 @@
     "published": "2026-11-13",
     "accessed": "2026-11-16",
     "kind": "primary",
-    "quote": null
+    "quote": null,
+    "gone": "2026-12-28"
   },
   "servicenow-744000161590090": {
     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161590090-sr-outbound-product-manager-intern-mba-summer-2027",
@@ -3730,7 +3797,8 @@
     "published": "2026-11-13",
     "accessed": "2026-11-16",
     "kind": "primary",
-    "quote": null
+    "quote": null,
+    "gone": "2026-12-28"
   },
   "servicenow-builtin-workplace": {
     "url": "https://builtin.com/company/servicenow/faq/workplace-perception",
@@ -4400,6 +4468,24 @@
     "accessed": "2026-10-04",
     "kind": "secondary",
     "quote": "simpler and faster company"
+  },
+  "tiktok-7710030288166422789": {
+    "url": "https://lifeattiktok.com/search/7710030288166422789",
+    "title": "TikTok Channel Sales Project Intern (GBS) - 2027 Start (MBA) (7710030288166422789)",
+    "publisher": "TikTok",
+    "published": null,
+    "accessed": "2026-12-28",
+    "kind": "primary",
+    "quote": null
+  },
+  "tiktok-7721822220305795381": {
+    "url": "https://lifeattiktok.com/search/7721822220305795381",
+    "title": "Creator Programs Project Intern (TikTok-Operations-Emerging Verticals) - 2027 Start (MBA) (7721822220305795381)",
+    "publisher": "TikTok",
+    "published": null,
+    "accessed": "2026-12-28",
+    "kind": "primary",
+    "quote": null
   },
   "tiktok-ads-pm-intern-2027": {
     "url": "https://simplify.jobs/p/3085d453-c413-4fb3-9fc6-7da1855ee4f1/Product-Manager-Intern",
