@@ -137,12 +137,30 @@
     "kind": "primary",
     "quote": null
   },
+  "adobe-R172745": {
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-MBA-Intern---Corporate-Development_R172745",
+    "title": "2027 MBA Intern - Corporate Development (R172745)",
+    "publisher": "Adobe Workday",
+    "published": "2026-10-26",
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
   "adobe-R172922": {
     "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/New-York/XMLNAME-2027-MBA-Intern---Digital-Strategy-Associate--Strategic-Advisory_R172922",
     "title": "2027 MBA Intern - Digital Strategy Associate, Strategic Advisory (R172922)",
     "publisher": "Adobe Workday",
     "published": "2026-10-21",
     "accessed": "2026-10-22",
+    "kind": "primary",
+    "quote": null
+  },
+  "adobe-R173406": {
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Enterprise-FP-A_R173406",
+    "title": "2027 MBA Intern - Enterprise FP&A (R173406)",
+    "publisher": "Adobe Workday",
+    "published": "2026-12-11",
+    "accessed": "2027-01-01",
     "kind": "primary",
     "quote": null
   },
@@ -3119,6 +3137,141 @@
     "publisher": "NVIDIA Workday",
     "published": "2026-10-21",
     "accessed": "2026-10-22",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2028420": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420",
+    "title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 (JR2028420)",
+    "publisher": "NVIDIA Workday",
+    "published": null,
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2028699": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Marketing-MBA-Intern--AI-Infrastructure---Summer-2027_JR2028699",
+    "title": "Product Marketing MBA Intern, AI Infrastructure — Summer 2027 (JR2028699)",
+    "publisher": "NVIDIA Workday",
+    "published": "2026-11-25",
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2028995": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Product-Marketing-MBA-Intern--AI-Infrastructure---Summer-2027_JR2028995",
+    "title": "Technical Product Marketing MBA Intern, AI Infrastructure - Summer 2027 (JR2028995)",
+    "publisher": "NVIDIA Workday",
+    "published": "2026-11-25",
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2029332": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332",
+    "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027 (JR2029332)",
+    "publisher": "NVIDIA Workday",
+    "published": "2026-11-30",
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2029334": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334",
+    "title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 (JR2029334)",
+    "publisher": "NVIDIA Workday",
+    "published": "2026-12-08",
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2029396": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Marketing-Manager-for-Local-AI-MBA-Intern--Summer-2027_JR2029396",
+    "title": "Product Marketing Manager for Local AI MBA Intern, Summer 2027 (JR2029396)",
+    "publisher": "NVIDIA Workday",
+    "published": "2026-12-08",
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2029509": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Marketing-Manager-MBA-Intern--Digital-Health-AI---Summer-2027_JR2029509",
+    "title": "Product Marketing Manager MBA Intern, Digital Health AI - Summer 2027 (JR2029509)",
+    "publisher": "NVIDIA Workday",
+    "published": "2026-11-25",
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2029532": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Corporate-Development-MBA-Intern---Summer-2027_JR2029532-1",
+    "title": "Corporate Development MBA Intern - Summer 2027 (JR2029532)",
+    "publisher": "NVIDIA Workday",
+    "published": "2026-11-25",
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2029628": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628",
+    "title": "Product Management Space Compute MBA Intern - Summer 2027 (JR2029628)",
+    "publisher": "NVIDIA Workday",
+    "published": "2026-11-25",
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2029639": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639",
+    "title": "Product Management MBA Intern, GenAI Data Strategy - Summer 2027 (JR2029639)",
+    "publisher": "NVIDIA Workday",
+    "published": "2026-11-25",
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2030055": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Influencer-Marketing-MBA-Intern---Summer-2027_JR2030055-1",
+    "title": "Influencer Marketing MBA Intern - Summer 2027 (JR2030055)",
+    "publisher": "NVIDIA Workday",
+    "published": "2026-11-25",
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2030321": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Global-Marketing-MBA-Intern--Campaign-and-Partner-Marketing---Summer-2027_JR2030321",
+    "title": "Global Marketing MBA Intern, Campaign and Partner Marketing - Summer 2027 (JR2030321)",
+    "publisher": "NVIDIA Workday",
+    "published": "2026-12-09",
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2030440": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440",
+    "title": "Product Management MBA Intern, Nemotron - Summer 2027 (JR2030440)",
+    "publisher": "NVIDIA Workday",
+    "published": null,
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2031238": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Segment-Sales-Intern--NVIDIA-Cloud-Partner---Summer-2027_JR2031238-1",
+    "title": "Segment Sales Intern, NVIDIA Cloud Partner - Summer 2027 (JR2031238)",
+    "publisher": "NVIDIA Workday",
+    "published": "2026-12-10",
+    "accessed": "2027-01-01",
+    "kind": "primary",
+    "quote": null
+  },
+  "nvidia-JR2031490": {
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Analyst-MBA-Intern---Summer-2027_JR2031490",
+    "title": "Treasury Analyst MBA Intern – Summer 2027 (JR2031490)",
+    "publisher": "NVIDIA Workday",
+    "published": "2026-12-15",
+    "accessed": "2027-01-01",
     "kind": "primary",
     "quote": null
   },
